@@ -4492,7 +4492,7 @@
       "id": "workflow-moss-image-xbhh-1kv7j7m",
       "name": "moss-image-XBHH",
       "category": "workflow",
-      "summary": "群友插件特化版本",
+      "summary": "群友插件特化版本，替换原lora-manager插件",
       "description": "",
       "tags": [],
       "archived": false,
