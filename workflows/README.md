@@ -10,4 +10,3 @@
 | workflow | [moss-image-XBHH](workflow/moss-image-XBHH/) | [v1.0](workflow/moss-image-XBHH/versions/v1.0/workflow.json) |
 | workflow | [MOSS-workflow-M8](workflow/MOSS-workflow-M8/) | [v1.3](workflow/MOSS-workflow-M8/versions/v1.3/workflow.json) |
 | workflow | [No-AI-tager-minimax-h3-workflow](workflow/No-AI-tager-minimax-h3-workflow/) | [v1.0](workflow/No-AI-tager-minimax-h3-workflow/versions/v1.0/workflow.json) |
-| workflow | [SDXL](workflow/SDXL/) | [v1.0](workflow/SDXL/versions/v1.0/workflow.json) |
