@@ -4720,7 +4720,7 @@
       "id": "workflow-m8workflow-xhbb-1wbo03q",
       "name": "m8workflow-XHBB",
       "category": "workflow",
-      "summary": "",
+      "summary": "群友插件特化版本，替换原lora-manager插件",
       "description": "",
       "tags": [],
       "archived": false,
