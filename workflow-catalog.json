@@ -5047,8 +5047,8 @@
       "tags": [],
       "archived": false,
       "cover": {
-        "url": "https://github.com/chenr5934-tech/M8-workflows/releases/download/workflow-anima-snapref-m8-jhuh8p-v1.2/workflow-anima-snapref-m8-jhuh8p-v1.2-cover.png",
-        "sha256": "d1269d5b0ee1cec43646f2e6074a691fce46003acc28e9f153929797199e0fa2"
+        "url": "https://github.com/chenr5934-tech/M8-workflows/releases/download/workflow-anima-snapref-m8-jhuh8p-v1.3/workflow-anima-snapref-m8-jhuh8p-v1.3-cover.png",
+        "sha256": "5c36c8202bec4999055110b3a5bc064a29217a5bf6123086d7e770671d9cc95c"
       },
       "versions": [
         {
@@ -5642,6 +5642,201 @@
           ],
           "models": [],
           "repository_path": "workflows/workflow/Anima-snapref-M8/versions/v1.2"
+        },
+        {
+          "version": "1.3",
+          "published_at": "2026-12-23T03:54:28.332000Z",
+          "release_tag": "workflow-anima-snapref-m8-jhuh8p-v1.3",
+          "changelog": "简化操作面板，支持画风/角色/画风+角色/双人+画风+角色任意组合参考。注意：双人参考需写明2girls提示词",
+          "comfyui": {
+            "minimum": "0.49.3",
+            "maximum": "0.49.3"
+          },
+          "package": {
+            "url": "https://github.com/chenr5934-tech/M8-workflows/releases/download/workflow-anima-snapref-m8-jhuh8p-v1.3/Anima-snapref-M8-v1.3.zip",
+            "size": 1381799,
+            "sha256": "a76c957b4c5206195caea8a8ef36aa386232eae480a6e2aefaf7fa1ede3f642c"
+          },
+          "preview": {
+            "url": "https://github.com/chenr5934-tech/M8-workflows/releases/download/workflow-anima-snapref-m8-jhuh8p-v1.3/workflow-anima-snapref-m8-jhuh8p-v1.3-cover.png",
+            "sha256": "5c36c8202bec4999055110b3a5bc064a29217a5bf6123086d7e770671d9cc95c"
+          },
+          "custom_nodes": [
+            {
+              "registry_id": null,
+              "name": "ComfyUI-4A-Prompt-Manager",
+              "version": null,
+              "commit": "1faa5a1eff37a68af74224b7b02262d83dc4aad9",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/tsukino4a/ComfyUI-4A-Prompt-Manager"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-Aaalice-Image-Picker",
+              "version": null,
+              "commit": "e31e21061e010f64ba7060c5c7035863e1a21496",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/Aaalice233/ComfyUI-Aaalice-Image-Picker"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-Autocomplete-Aaalice",
+              "version": null,
+              "commit": "7b26acc290f773128a9fbb07af1c2d6495fd3a8d",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/Aaalice233/ComfyUI-Autocomplete-Aaalice"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-Easy-Use",
+              "version": null,
+              "commit": "f552f400d00bd4d5f9b87fde72ec5759a7626a10",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/yolain/ComfyUI-Easy-Use"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-Impact-Pack",
+              "version": null,
+              "commit": "cefd6ec120317b39b02d7ee441dca09b431014a7",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack"
+            },
+            {
+              "registry_id": null,
+              "name": "comfyui-Inspire-Pack",
+              "version": null,
+              "commit": "8c0469bffba9ace2b22bec485f423876cb54f083",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/ltdrdata/ComfyUI-Inspire-Pack"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-Lora-Manager",
+              "version": null,
+              "commit": "7e106a035d070e9899c0f7b5e196adcf15aecc70",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/willmiao/ComfyUI-Lora-Manager"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-M8-nodes",
+              "version": null,
+              "commit": "66f7fce5655f9003c84257f90e479045381f6080",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/chenr5934-tech/ComfyUI-M8nodes"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-NVIDIA-RTX-VSR-Pro",
+              "version": null,
+              "commit": "49733df7a02446cf1c1fac4af6f6181682522303",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/whmc76/ComfyUI-NVIDIA-RTX-VSR-Pro"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-ppm",
+              "version": null,
+              "commit": "d0bf86969b168dd54231afb172c089f257622d26",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/pamparamm/ComfyUI-ppm"
+            },
+            {
+              "registry_id": null,
+              "name": "ComfyUI-WD-Timm-Tagger",
+              "version": null,
+              "commit": "0729015dbd873abbded3796c5345f6328d3aa27d",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/bedovyy/ComfyUI-WD-Timm-Tagger"
+            },
+            {
+              "registry_id": null,
+              "name": "DLSS5-Comfyui",
+              "version": null,
+              "commit": "08cf51ae37c05782e4b6a478c927b0edbe148c46",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/storyAura/DLSS5-Comfyui"
+            },
+            {
+              "registry_id": null,
+              "name": "RES4LYF",
+              "version": null,
+              "commit": "0dd475a83a2dfc9a5c40eb5fa0ccacdf62c74800",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/ClownsharkBatwing/RES4LYF"
+            },
+            {
+              "registry_id": null,
+              "name": "rgthree-comfy",
+              "version": null,
+              "commit": "274be266c91a00b99123230ba6b7cba210e48fd5",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/rgthree/rgthree-comfy"
+            },
+            {
+              "registry_id": null,
+              "name": "WeiLin-Comfyui-Tools",
+              "version": null,
+              "commit": "5b0b8730193d498432e2fc43549b42edcb498c63",
+              "required": true,
+              "manual": true,
+              "source_url": "https://github.com/weilin9999/WeiLin-Comfyui-Tools"
+            }
+          ],
+          "inputs": [
+            {
+              "source": "M8-example.png",
+              "archive": "inputs/df0ea6395465-M8-example.png",
+              "size": 464258,
+              "sha256": "df0ea6395465f71f5baade2f4d678d688fe972d547eec1912d4da8bfe2e7d235",
+              "node_ids": [
+                "1266",
+                "1270",
+                "1340",
+                "1423",
+                "1440",
+                "1462",
+                "7085",
+                "7120",
+                "7404",
+                "7408",
+                "8047",
+                "8050",
+                "8053",
+                "8056",
+                "8079",
+                "8081",
+                "8082",
+                "8083",
+                "8085",
+                "8088",
+                "8089",
+                "8090",
+                "8091",
+                "8093",
+                "835",
+                "872",
+                "878"
+              ]
+            }
+          ],
+          "models": [],
+          "repository_path": "workflows/workflow/Anima-snapref-M8/versions/v1.3"
         }
       ],
       "repository_path": "workflows/workflow/Anima-snapref-M8"
